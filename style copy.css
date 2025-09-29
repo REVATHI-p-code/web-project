@@ -1,0 +1,71 @@
+/* Section background */
+#about-us, #contact-us {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+#about-us h2, #contact-us h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* About Us Section */
+#about-us .col-lg-6 {
+    padding-right: 100px;
+
+}
+
+#about-us img {
+    border-radius: 15px;
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Contact Us Section */
+#contact-us .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#contact-us .card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+#contact-us img {
+    border-radius: 10px;
+    
+}
+
+/* Navbar Link Hover */
+.navbar-nav .nav-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Smooth scroll effect */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #ee2516, #e9b0b0), url('images/hero-bg.jpg') no-repeat center center;
+    background-size: cover;
+    color: white;
+}
+
+.hero .btn {
+    font-size: 1.2rem;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.hero .btn:hover {
+    background-color: #1450ea;
+    transform: scale(1.05);
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.1);
+}
+.custom-navbar {
+    background: linear-gradient(to right, #f44336, #eb9f9f); /* Red to White gradient */
+}
